@@ -1,0 +1,7 @@
+interface:
+  display_name: "Grok API Search"
+  short_description: "Search through Grok2API with a fixed prompt"
+  default_prompt: "Use $grok-api-search to search the web through an existing Grok2API deployment by passing only the search query."
+
+policy:
+  allow_implicit_invocation: true
